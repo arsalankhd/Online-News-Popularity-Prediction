@@ -52,7 +52,6 @@ The models were evaluated using the following metrics:
 
 The performance of the models on the test set was compared to determine the most effective approach. The results highlighted the effectiveness of regularized models in this prediction task.
 
-*(شما می‌توانید در اینجا خلاصه‌ای از بهترین نتایج یا مدلی که بهترین عملکرد را داشت اضافه کنید.)*
 
 ---
 
